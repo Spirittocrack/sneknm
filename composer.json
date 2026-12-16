@@ -1,0 +1,71 @@
+{
+    "name": "roundly-consulting/trading-analytics-for-laravel",
+    "description": "Calculate trading performance analytics — P&L, returns, streaks, profit factor — for Laravel.",
+    "keywords": [
+        "Roundly Consulting",
+        "laravel",
+        "trading",
+        "analytics"
+    ],
+    "homepage": "https://roundly-consulting.com/open-source/docs/trading-analytics-for-laravel",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Andrej Mihaliak",
+            "email": "andrej@mihaliak.com",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "docs": "https://roundly-consulting.com/open-source/docs/trading-analytics-for-laravel"
+    },
+    "require": {
+        "php": "^8.4",
+        "ext-bcmath": "*",
+        "illuminate/contracts": "^13.0",
+        "illuminate/database": "^13.0",
+        "illuminate/support": "^13.0",
+        "roundly-consulting/enums-for-laravel": "^2.0",
+        "roundly-consulting/package-toolkit-for-laravel": "^2.0"
+    },
+    "require-dev": {
+        "larastan/larastan": "^3.0",
+        "laravel/pint": "^1.18",
+        "nunomaduro/collision": "^8.8|^9.0",
+        "orchestra/testbench": "^11.0",
+        "pestphp/pest": "^5.0",
+        "pestphp/pest-plugin-arch": "^5.0",
+        "pestphp/pest-plugin-laravel": "^5.0",
+        "roundly-consulting/testing-for-laravel": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "RoundlyConsulting\\TradingAnalytics\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "RoundlyConsulting\\TradingAnalytics\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "format": "vendor/bin/pint",
+        "analyse": "vendor/bin/phpstan analyse --no-progress",
+        "test": "vendor/bin/pest",
+        "test-coverage": "vendor/bin/pest --coverage --min=90"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "phpstan/extension-installer": true
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "RoundlyConsulting\\TradingAnalytics\\TradingAnalyticsServiceProvider"
+            ]
+        }
+    }
+}
